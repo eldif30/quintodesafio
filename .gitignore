@@ -1,0 +1,16 @@
+# dependencias
+node_modules/
+
+# credenciales/entornos
+.env
+
+# logs y cache
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# sistema/editor
+.DS_Store
+.vscode/
